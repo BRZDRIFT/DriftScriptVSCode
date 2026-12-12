@@ -141,11 +141,11 @@
       "patterns": [
         {
           "name": "storage.type.primitive.driftscript",
-          "match": "\\b(array|table|int|float|string|bool|void)\\b"
+          "match": "\\b(array|table|int|float|string|bool|void|FloatN|VecN|IntN)\\b"
         },
         {
           "name": "support.type.vector.driftscript",
-          "match": "\\b(object|Expr|mixed|Random|ComplexColor|VecN|Vec2|Vec3|Vec4|FloatN|Float2|Float3|Float4|IntN|Int2|Int3|Int4|AABR|AABR_float|AABR_int)\\b"
+          "match": "\\b(object|Expr|mixed|Random|ComplexColor|Vec2|Vec3|Vec4|Float2|Float3|Float4|Int2|Int3|Int4|AABR|AABR_float|AABR_int)\\b"
         },
         {
           "name": "support.type.vector.driftscript",
