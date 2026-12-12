@@ -145,11 +145,11 @@
         },
         {
           "name": "support.type.vector.driftscript",
-          "match": "\\b(object|Expr|mixed|Random|ComplexColor|Vec2|Vec3|Vec4|Float2|Float3|Float4|Int2|Int3|Int4|AABR|AABR_float|AABR_int)\\b"
+          "match": "\\b(object|Expr|mixed|Random|ComplexColor|VecN|Vec2|Vec3|Vec4|FloatN|Float2|Float3|Float4|IntN|Int2|Int3|Int4|AABR|AABR_float|AABR_int)\\b"
         },
         {
           "name": "support.type.vector.driftscript",
-          "match": "\\b(Race|DeathCause|EffectType|AttackType|VictoryStatus|SpecialPlayer|SpecialForce|CommandType|EventType|ExplosionEventType|ShapeType|BoundsCheck|LocationProp|GunShipState|UnitProp|SimProp|DecalProp|PlayerProp|ArmorType|ForceProp|UdProp|TerrainType|SecondaryTerrainTypeNormal|Unicode|ColorType|Expr|DynValType|BinaryOp|UnaryOp|BuildStructureItemTable|AutoAttackTable|BuildItemTable|BuildItemType|enum_val|AuraTable|ExplosionType|TextHorzExpandDirection|TextVertExpandDirection|TextHorzAlign|TextVertAlign|ObjectiveStatus|HatType)\\b"
+          "match": "\\b(Race|DeathCause|EffectType|AttackType|VictoryStatus|SpecialPlayer|SpecialForce|CommandType|EventType|ExplosionEventType|ShapeType|BoundsCheck|LocationProp|GunShipState|UnitProp|SimProp|DecalProp|PlayerProp|ArmorType|ForceProp|UdProp|TerrainType|SecondaryTerrainTypeNormal|Unicode|ColorType|Expr|DynValType|BinaryOp|UnaryOp|BuildStructureItemTable|AutoAttackTable|BuildItemTable|BuildItemType|enum_val|AuraTable|ExplosionType|TextHorzExpandDirection|TextVertExpandDirection|TextHorzAlign|TextVertAlign|ObjectiveStatus|HatType|ShoeType)\\b"
         }
       ]
     },
