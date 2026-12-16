@@ -141,7 +141,7 @@
       "patterns": [
         {
           "name": "storage.type.primitive.driftscript",
-          "match": "\\b(array|table|int|float|string|bool|void|mixed|object)\\b"
+          "match": "\\b(array|table|int|float|string|bool|void|mixed|object|weakref)\\b"
         },
         {
           "name": "support.type.vector.driftscript",
