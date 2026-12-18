@@ -145,7 +145,7 @@
         },
         {
           "name": "support.type.vector.driftscript",
-          "match": "\\b(VecN|Vec2|Vec3|Vec4|FloatN|Float2|Float3|Float4|IntN|Int2|Int3|Int4|AABR|AABR_float|AABR_int|Race|DeathCause|EffectType|AttackType|VictoryStatus|SpecialPlayer|SpecialForce|CommandType|EventType|ExplosionEventType|ShapeType|BoundsCheck|LocationProp|GunShipState|UnitProp|SimProp|DecalProp|PlayerProp|ArmorType|ForceProp|UdProp|TerrainType|SecondaryTerrainTypeNormal|Unicode|ColorType|Expr|DynValType|BinaryOp|UnaryOp|BuildStructureItemTable|AutoAttackTable|BuildItemTable|BuildItemType|enum_val|AuraTable|ExplosionType|TextHorzExpandDirection|TextVertExpandDirection|TextHorzAlign|TextVertAlign|ObjectiveStatus|HatType|ShoeType|Random|ComplexColor|KeyboardKey)\\b"
+          "match": "\\b(VecN|Vec2|Vec3|Vec4|FloatN|Float2|Float3|Float4|IntN|Int2|Int3|Int4|AABR|AABR_float|AABR_int|Race|DeathCause|EffectType|AttackType|VictoryStatus|SpecialPlayer|SpecialForce|CommandType|EventType|ExplosionEventType|ShapeType|BoundsCheck|LocationProp|GunShipState|UnitProp|SimProp|DecalProp|PlayerProp|ArmorType|ForceProp|UdProp|TerrainType|SecondaryTerrainTypeNormal|Unicode|ColorType|Expr|DynValType|BinaryOp|UnaryOp|BuildStructureItemTable|AutoAttackTable|BuildItemTable|BuildItemType|enum_val|AuraTable|ExplosionType|TextHorzExpandDirection|TextVertExpandDirection|TextHorzAlign|TextVertAlign|ObjectiveStatus|HatType|ShoeType|Random|ComplexColor|InputButton)\\b"
         }
       ]
     },
